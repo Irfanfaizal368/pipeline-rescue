@@ -1,0 +1,270 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "utc": "2026-12-14T12:52:35.828948+00:00",
+  "count": 20,
+  "unavailable": 0,
+  "scores": {
+    "names": {
+      "correct": 8,
+      "unsupported_answers": 3
+    },
+    "bm25": {
+      "correct": 15,
+      "unsupported_answers": 4
+    },
+    "rag": {
+      "correct": 18,
+      "unsupported_answers": 0
+    }
+  },
+  "rows": [
+    {
+      "question": "Which column represents the MTA Congestion Relief Zone charge?",
+      "expected": "cbd_congestion_fee",
+      "names": "mta_tax",
+      "bm25": "cbd_congestion_fee",
+      "rag": null,
+      "mode": "abstained",
+      "ms": 572,
+      "answer": "The retrieved definitions do not establish an answer.",
+      "citations": []
+    },
+    {
+      "question": "Which charge started January 5, 2025?",
+      "expected": "cbd_congestion_fee",
+      "names": null,
+      "bm25": "cbd_congestion_fee",
+      "rag": "cbd_congestion_fee",
+      "mode": "groq",
+      "ms": 396,
+      "answer": "The per\u2011trip charge for MTA's Congestion Relief Zone started on Jan.\u202f5,\u202f2025.",
+      "citations": [
+        "2025:cbd_congestion_fee"
+      ]
+    },
+    {
+      "question": "Where is the NYS congestion surcharge collected on a trip recorded?",
+      "expected": "congestion_surcharge",
+      "names": "congestion_surcharge",
+      "bm25": "congestion_surcharge",
+      "rag": "congestion_surcharge",
+      "mode": "groq",
+      "ms": 551,
+      "answer": "It is recorded as the total amount collected in the trip for the NYS congestion surcharge.",
+      "citations": [
+        "2025:congestion_surcharge"
+      ]
+    },
+    {
+      "question": "Which column holds the state congestion surcharge, not the MTA zone charge?",
+      "expected": "congestion_surcharge",
+      "names": "congestion_surcharge",
+      "bm25": "cbd_congestion_fee",
+      "rag": "congestion_surcharge",
+      "mode": "groq",
+      "ms": 450,
+      "answer": "The column for the state (NYS) congestion surcharge is the one described as \"Total amount collected in trip for NYS congestion surcharge.\"",
+      "citations": [
+        "2025:congestion_surcharge"
+      ]
+    },
+    {
+      "question": "Which field records charges for pickups at JFK or LaGuardia?",
+      "expected": "airport_fee",
+      "names": null,
+      "bm25": "airport_fee",
+      "rag": null,
+      "mode": "abstained",
+      "ms": 521,
+      "answer": "The retrieved definitions do not establish an answer.",
+      "citations": []
+    },
+    {
+      "question": "Which column records road tolls?",
+      "expected": "tolls_amount",
+      "names": "tolls_amount",
+      "bm25": "tolls_amount",
+      "rag": "tolls_amount",
+      "mode": "groq",
+      "ms": 376,
+      "answer": "The column that records road tolls is \"tolls_amount\".",
+      "citations": [
+        "2025:tolls_amount"
+      ]
+    },
+    {
+      "question": "Which field is automatically populated for credit card tips?",
+      "expected": "tip_amount",
+      "names": null,
+      "bm25": "tip_amount",
+      "rag": "tip_amount",
+      "mode": "groq",
+      "ms": 435,
+      "answer": "The tip_amount field is automatically populated for credit card tips.",
+      "citations": [
+        "2025:tip_amount"
+      ]
+    },
+    {
+      "question": "Which amount charged to passengers excludes cash tips?",
+      "expected": "total_amount",
+      "names": "total_amount",
+      "bm25": "total_amount",
+      "rag": "total_amount",
+      "mode": "groq",
+      "ms": 444,
+      "answer": "The total_amount field is the amount charged to passengers and it does not include cash tips.",
+      "citations": [
+        "2025:total_amount"
+      ]
+    },
+    {
+      "question": "Where do I find the time and distance charge calculated by the meter?",
+      "expected": "fare_amount",
+      "names": "trip_distance",
+      "bm25": "fare_amount",
+      "rag": "fare_amount",
+      "mode": "groq",
+      "ms": 466,
+      "answer": "The time\u2011and\u2011distance fare calculated by the meter is provided in the fare_amount column.",
+      "citations": [
+        "2025:fare_amount"
+      ]
+    },
+    {
+      "question": "Which surcharge started in 2015?",
+      "expected": "improvement_surcharge",
+      "names": "improvement_surcharge",
+      "bm25": "improvement_surcharge",
+      "rag": "improvement_surcharge",
+      "mode": "groq",
+      "ms": 435,
+      "answer": "The improvement surcharge began being levied in 2015.",
+      "citations": [
+        "2025:improvement_surcharge"
+      ]
+    },
+    {
+      "question": "What tax is triggered by the metered rate?",
+      "expected": "mta_tax",
+      "names": "mta_tax",
+      "bm25": "mta_tax",
+      "rag": "mta_tax",
+      "mode": "groq",
+      "ms": 411,
+      "answer": "The tax automatically triggered based on the metered rate is the MTA tax.",
+      "citations": [
+        "2025:mta_tax"
+      ]
+    },
+    {
+      "question": "Where is the origin of an e-hail request recorded?",
+      "expected": "request_source",
+      "names": "request_source",
+      "bm25": "request_source",
+      "rag": "request_source",
+      "mode": "groq",
+      "ms": 483,
+      "answer": "The origin of an e\u2011hail request is recorded in the request_source field.",
+      "citations": [
+        "2025:request_source"
+      ]
+    },
+    {
+      "question": "Which field represents the date and time the taxi meter was disengaged?",
+      "expected": "tpep_dropoff_datetime",
+      "names": null,
+      "bm25": "tpep_dropoff_datetime",
+      "rag": "tpep_dropoff_datetime",
+      "mode": "groq",
+      "ms": 398,
+      "answer": "tpep_dropoff_datetime",
+      "citations": [
+        "2025:tpep_dropoff_datetime"
+      ]
+    },
+    {
+      "question": "Where is the zone in which the taximeter was engaged?",
+      "expected": "pulocationid",
+      "names": null,
+      "bm25": "pulocationid",
+      "rag": "pulocationid",
+      "mode": "groq",
+      "ms": 477,
+      "answer": "The zone where the taximeter was engaged is given by the TLC Taxi Zone ID in the pulocationid field.",
+      "citations": [
+        "2025:pulocationid"
+      ]
+    },
+    {
+      "question": "How many miles were logged according to the taximeter? Name the field.",
+      "expected": "trip_distance",
+      "names": null,
+      "bm25": "trip_distance",
+      "rag": "trip_distance",
+      "mode": "groq",
+      "ms": 419,
+      "answer": "The field is `trip_distance`.",
+      "citations": [
+        "2025:trip_distance"
+      ]
+    },
+    {
+      "question": "Which column describes how the passenger paid?",
+      "expected": "payment_type",
+      "names": "passenger_count",
+      "bm25": "payment_type",
+      "rag": "payment_type",
+      "mode": "groq",
+      "ms": 441,
+      "answer": "The column is payment_type, which is a numeric code signifying how the passenger paid for the trip.",
+      "citations": [
+        "2025:payment_type"
+      ]
+    },
+    {
+      "question": "What is the dollar rate of the airport fee?",
+      "expected": null,
+      "names": "airport_fee",
+      "bm25": "airport_fee",
+      "rag": null,
+      "mode": "abstained",
+      "ms": 486,
+      "answer": "The retrieved definitions do not establish an answer.",
+      "citations": []
+    },
+    {
+      "question": "Which column gives the driver's full legal name?",
+      "expected": null,
+      "names": null,
+      "bm25": "cbd_congestion_fee",
+      "rag": null,
+      "mode": "abstained",
+      "ms": 271,
+      "answer": "The retrieved definitions do not establish an answer.",
+      "citations": []
+    },
+    {
+      "question": "How much was the NYS congestion surcharge in 2019?",
+      "expected": null,
+      "names": "congestion_surcharge",
+      "bm25": "congestion_surcharge",
+      "rag": null,
+      "mode": "abstained",
+      "ms": 353,
+      "answer": "The retrieved definitions do not establish an answer.",
+      "citations": []
+    },
+    {
+      "question": "What exact payment code means cash?",
+      "expected": null,
+      "names": "payment_type",
+      "bm25": "payment_type",
+      "rag": null,
+      "mode": "abstained",
+      "ms": 763,
+      "answer": "The retrieved definitions do not establish an answer.",
+      "citations": []
+    }
+  ]
+}
