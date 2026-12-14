@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pipeline Rescue · Incident console</title>
+  <link rel="icon" href="/assets/mark.svg">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <header><nav>
+    <div class="brand"><img src="/assets/mark.svg" alt="">Pipeline Rescue</div>
+    <div class="links"><a href="/docs" target="_blank" rel="noopener">API ↗</a><button id="reset">New incident</button></div>
+  </nav></header>
+  <main>
+    <div class="heading">
+      <div><small>NYC yellow taxi · Financial reporting</small><h1>Congestion charges</h1></div>
+      <span id="status" role="status" aria-live="polite">Loading…</span>
+    </div>
+    <div id="error" role="alert" hidden></div>
+    <div id="setup">
+      <div class="intro">
+        <div><h2>Two fees. One broken report.</h2><p>A new charge appeared in 2025. Can you repair the pipeline without losing money or mixing up who collected it?</p></div>
+        <div class="graphic" aria-hidden="true"><span>NYS</span><span>MTA</span><b>?</b></div>
+      </div>
+      <form id="sample">
+        <label>Source date<select id="date"></select></label>
+        <label>First trips<input type="number" min="10" max="1000" required id="count" value="1000"></label>
+        <label class="check"><input type="checkbox" id="live"><span id="mode">LangChain retrieval</span></label>
+        <button class="primary" type="submit">Investigate drift →</button>
+      </form>
+      <div id="preview"></div>
+      <section>
+        <small>Contract check</small>
+        <h2>2023 report meets a 2025 source</h2>
+        <p>The legacy projection expects eight fields. The incoming projection adds two. A strict loader stops here; silently discarding unknown fields may corrupt the report.</p>
+        <div id="schema"></div>
+      </section>
+      <p class="foot">Real NYC Open Data samples · Reproduced incident · No production writes</p>
+    </div>
+    <div id="incident" hidden>
+      <div class="line"><span id="ref"></span><span id="progress"></span></div>
+      <div id="summary"></div>
+      <div class="grid">
+        <div>
+          <section id="work"></section>
+          <section id="history"></section>
+        </div>
+        <div>
+          <section id="finding"></section>
+          <section>
+            <h2>Ask the data dictionary</h2>
+            <form id="ask">
+              <label for="query">Question about the 2025 fields</label>
+              <textarea id="query" rows="2" required minlength="4" maxlength="240">Which fee applies to airport pickups?</textarea>
+              <p class="foot" id="privacy"></p>
+              <button>Find evidence →</button>
+            </form>
+            <div id="answer" role="status"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+    <footer>Source: <a href="https://data.cityofnewyork.us/d/4b4i-vvec" target="_blank" rel="noopener">2023 TLC ↗</a> · <a href="https://data.cityofnewyork.us/d/irx2-vgm4" target="_blank" rel="noopener">2025 TLC ↗</a> · USD, net of reversals · Congestion charges only, not total fares</footer>
+  </main>
+</body>
+</html>

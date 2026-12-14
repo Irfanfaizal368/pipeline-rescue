@@ -1,0 +1,79 @@
+{
+  "captured_utc": "2026-12-14T12:48:36.900745+00:00",
+  "sources": {
+    "2023": {
+      "url": "https://data.cityofnewyork.us/api/views/4b4i-vvec.json",
+      "name": "2023 Yellow Taxi Trip Data",
+      "fields": {
+        "vendorid": "A code indicating the TPEP provider that provided the record. ",
+        "tpep_pickup_datetime": "The date and time when the meter was engaged.",
+        "tpep_dropoff_datetime": "The date and time when the meter was disengaged. ",
+        "passenger_count": "The number of passengers in the vehicle. ",
+        "trip_distance": "The elapsed trip distance in miles reported by the taximeter.",
+        "ratecodeid": "The final rate code in effect at the end of the trip.",
+        "store_and_fwd_flag": "This flag indicates whether the trip record was held in vehicle memory before sending to the vendor, aka \u201cstore and forward,\u201d because the vehicle did not have a connection to the server.",
+        "pulocationid": "TLC Taxi Zone in which the taximeter was engaged",
+        "dolocationid": "TLC Taxi Zone in which the taximeter was disengaged",
+        "payment_type": "A numeric code signifying how the passenger paid for the trip.",
+        "fare_amount": "The time-and-distance fare calculated by the meter. For additional information on the following columns, see https://www.nyc.gov/site/tlc/passengers/taxi-fare.page",
+        "extra": "Miscellaneous extras and surcharges.",
+        "mta_tax": "Tax that is automatically triggered based on the metered rate in use.",
+        "tip_amount": "Tip amount \u2013 This field is automatically populated for credit card tips. Cash tips are not included.",
+        "tolls_amount": "Total amount of all tolls paid in trip.",
+        "improvement_surcharge": "Improvement surcharge assessed trips at the flag drop. The improvement surcharge began being levied in 2015.",
+        "total_amount": "The total amount charged to passengers. Does not include cash tips.",
+        "congestion_surcharge": "Total amount collected in trip for NYS congestion surcharge.",
+        "airport_fee": "For pick up only at LaGuardia\u00a0and John F. Kennedy Airports."
+      }
+    },
+    "2025": {
+      "url": "https://data.cityofnewyork.us/api/views/irx2-vgm4.json",
+      "name": "2025 Yellow Taxi Trip Data",
+      "fields": {
+        "vendorid": "A code indicating the TPEP provider that provided the record.",
+        "tpep_pickup_datetime": "The date and time when the meter was engaged.",
+        "tpep_dropoff_datetime": "The date and time when the meter was disengaged.",
+        "passenger_count": "The number of passengers in the vehicle.",
+        "trip_distance": "The elapsed trip distance in miles reported by the taximeter.",
+        "ratecodeid": "The final rate code in effect at the end of the trip.",
+        "store_and_fwd_flag": "This flag indicates whether the trip record was held in vehicle memory before sending to the vendor, aka \u201cstore and forward,\u201d because the vehicle did not have a connection to the server.",
+        "pulocationid": "TLC Taxi Zone in which the taximeter was engaged",
+        "dolocationid": "TLC Taxi Zone in which the taximeter was disengaged",
+        "payment_type": "A numeric code signifying how the passenger paid for the trip.",
+        "fare_amount": "The time-and-distance fare calculated by the meter. For additional information on the following columns, see https://www.nyc.gov/site/tlc/passengers/taxi-fare.page",
+        "extra": "Miscellaneous extras and surcharges.",
+        "mta_tax": "Tax that is automatically triggered based on the metered rate in use.",
+        "tip_amount": "Tip amount \u2013 This field is automatically populated for credit card tips. Cash tips are not included.",
+        "tolls_amount": "Total amount of all tolls paid in trip.",
+        "improvement_surcharge": "Improvement surcharge assessed trips at the flag drop. The improvement surcharge began being levied in 2015.",
+        "total_amount": "The total amount charged to passengers. Does not include cash tips.",
+        "congestion_surcharge": "Total amount collected in trip for NYS congestion surcharge.",
+        "airport_fee": "For pick up only at LaGuardia and John F. Kennedy Airports.",
+        "cbd_congestion_fee": "Per-trip charge for MTA's Congestion Relief Zone starting Jan. 5, 2025",
+        "request_source": "Origin of e-hail request"
+      }
+    }
+  },
+  "files": {
+    "2023-02-01": {
+      "url": "https://data.cityofnewyork.us/resource/4b4i-vvec.csv?%24select=vendorid%2Cpayment_type%2Cfare_amount%2Ctip_amount%2Ctolls_amount%2Ctotal_amount%2Ccongestion_surcharge%2Cairport_fee&%24limit=1000&%24order=tpep_pickup_datetime%2C%3Aid&%24where=tpep_pickup_datetime+between+%272023-02-01T00%3A00%3A00%27+and+%272023-02-01T23%3A59%3A59%27+and+payment_type+in+%28%271%27%2C%272%27%2C%273%27%2C%274%27%29",
+      "sha256": "ece9864ecdaee76afe8949310f7c45bc1f9f0a790a156310881327de2a3e7e31",
+      "rows": 1000
+    },
+    "2025-02-01": {
+      "url": "https://data.cityofnewyork.us/resource/irx2-vgm4.csv?%24select=vendorid%2Cpayment_type%2Cfare_amount%2Ctip_amount%2Ctolls_amount%2Ctotal_amount%2Ccongestion_surcharge%2Cairport_fee%2Ccbd_congestion_fee%2Crequest_source&%24limit=1000&%24order=tpep_pickup_datetime%2C%3Aid&%24where=tpep_pickup_datetime+between+%272025-02-01T00%3A00%3A00%27+and+%272025-02-01T23%3A59%3A59%27+and+payment_type+in+%28%271%27%2C%272%27%2C%273%27%2C%274%27%29",
+      "sha256": "59c2a8ea6216a535b49325e31477cb5467bb6b69ce6e0a959944ef1588b976a1",
+      "rows": 1000
+    },
+    "2025-04-01": {
+      "url": "https://data.cityofnewyork.us/resource/irx2-vgm4.csv?%24select=vendorid%2Cpayment_type%2Cfare_amount%2Ctip_amount%2Ctolls_amount%2Ctotal_amount%2Ccongestion_surcharge%2Cairport_fee%2Ccbd_congestion_fee%2Crequest_source&%24limit=1000&%24order=tpep_pickup_datetime%2C%3Aid&%24where=tpep_pickup_datetime+between+%272025-04-01T00%3A00%3A00%27+and+%272025-04-01T23%3A59%3A59%27+and+payment_type+in+%28%271%27%2C%272%27%2C%273%27%2C%274%27%29",
+      "sha256": "52a3a4bcb07d9543c5069bc37c2980879b05b7d0789c51a91968054acc9f4cf2",
+      "rows": 1000
+    },
+    "2025-09-01": {
+      "url": "https://data.cityofnewyork.us/resource/irx2-vgm4.csv?%24select=vendorid%2Cpayment_type%2Cfare_amount%2Ctip_amount%2Ctolls_amount%2Ctotal_amount%2Ccongestion_surcharge%2Cairport_fee%2Ccbd_congestion_fee%2Crequest_source&%24limit=1000&%24order=tpep_pickup_datetime%2C%3Aid&%24where=tpep_pickup_datetime+between+%272025-09-01T00%3A00%3A00%27+and+%272025-09-01T23%3A59%3A59%27+and+payment_type+in+%28%271%27%2C%272%27%2C%273%27%2C%274%27%29",
+      "sha256": "e707566f647e2c9215303aac5e751749b4743ba3cf12902c209bbd01b5ff30b8",
+      "rows": 1000
+    }
+  }
+}

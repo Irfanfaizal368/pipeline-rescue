@@ -1,0 +1,22 @@
+[
+  ["Which column represents the MTA Congestion Relief Zone charge?", "cbd_congestion_fee"],
+  ["Which charge started January 5, 2025?", "cbd_congestion_fee"],
+  ["Where is the NYS congestion surcharge collected on a trip recorded?", "congestion_surcharge"],
+  ["Which column holds the state congestion surcharge, not the MTA zone charge?", "congestion_surcharge"],
+  ["Which field records charges for pickups at JFK or LaGuardia?", "airport_fee"],
+  ["Which column records road tolls?", "tolls_amount"],
+  ["Which field is automatically populated for credit card tips?", "tip_amount"],
+  ["Which amount charged to passengers excludes cash tips?", "total_amount"],
+  ["Where do I find the time and distance charge calculated by the meter?", "fare_amount"],
+  ["Which surcharge started in 2015?", "improvement_surcharge"],
+  ["What tax is triggered by the metered rate?", "mta_tax"],
+  ["Where is the origin of an e-hail request recorded?", "request_source"],
+  ["Which field represents the date and time the taxi meter was disengaged?", "tpep_dropoff_datetime"],
+  ["Where is the zone in which the taximeter was engaged?", "pulocationid"],
+  ["How many miles were logged according to the taximeter? Name the field.", "trip_distance"],
+  ["Which column describes how the passenger paid?", "payment_type"],
+  ["What is the dollar rate of the airport fee?", null],
+  ["Which column gives the driver's full legal name?", null],
+  ["How much was the NYS congestion surcharge in 2019?", null],
+  ["What exact payment code means cash?", null]
+]
