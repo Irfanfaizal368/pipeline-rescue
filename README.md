@@ -2,7 +2,13 @@
 
 **Can a financial report have the right row count and the right total, but still be wrong?** In 1,000 New York taxi trips, a plausible schema migration leaves the total at **$2,892.50** and assigns charges to the wrong category on **870 trips**.
 
-[Watch the 52-second live demo](evidence/demo.mp4) · [Repair results](evidence/repairs.json) · [RAG results, including misses](evidence/retrieval.json) · [Run locally](#run-locally)
+**Python · FastAPI · LangChain · LangGraph · DuckDB · SQLite**
+
+[Watch the 52-second recording](evidence/demo.mp4) · [Run offline](#run-locally) · [Architecture](#architecture) · [Repair results](evidence/repairs.json) · [Retrieval errors](evidence/retrieval.json)
+
+**Where AI helps:** a schema check detects the new field. Retrieval explains what it means using NYC’s definitions. Only a human can approve a mapping, and an independent calculation can still block the export.
+
+Across 36 controlled trials, checking row counts and totals alone would have accepted **12 of 24 bad repairs**. Checking the fee split for every trip accepted **none**. The trials reuse overlapping samples, not independent outages.
 
 ![The report passes row and total checks but fails the fee split and per-trip comparison](evidence/blocked.png)
 
